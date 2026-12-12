@@ -1,0 +1,18 @@
+# NovaCast Software License & Distribution Notice
+
+Copyright (c) 2026 NovaCast / JorchFord Studio. All Rights Reserved.
+
+1. DISTRIBUTION MODEL
+   Official precompiled, Developer ID signed, and Apple-notarized NovaCast macOS
+   packages are published in this repository:
+   - GitHub: https://github.com/jorchford/novacast-app/releases
+   - Website: https://www.needai.top/app/novacast
+
+2. PROPRIETARY SOFTWARE
+   The NovaCast macOS application, CoreDevice/Bonjour relay bridge, and source
+   code are proprietary intellectual property (closed-source).
+   Decompilation, reverse engineering, or redistribution of modified binaries is
+   strictly prohibited.
+
+DISCLAIMER OF WARRANTY:
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
