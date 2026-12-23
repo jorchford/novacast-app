@@ -57,15 +57,15 @@
 brew install --cask jorchford/novacast-app/novacast
 ```
 
-### 📥 方式二：官方公证独立压缩包下载（`v1.3`, Build 2）
+### 📥 方式二：官方公证独立压缩包下载（`v1.3.1`, Build 3）
 
 所有预编译包均已集成 **Apple Developer ID 签名** 并通过 **Apple 云端公证钉合**，可在 [GitHub Releases](https://github.com/jorchford/novacast-app/releases)、[`downloads/`](downloads) 目录或 [NeedAI 官网专页](https://www.needai.top/app/novacast) 直接下载：
 
 | 文件名称 | 架构说明 | 适用机型 | 仓库直链下载 | GitHub Release 下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **`NovaCast-Universal.zip`** | **Universal 2 通用版 (推荐)** | M1–M4 Apple Silicon 与 Intel Mac 全系列 | [直链下载](downloads/NovaCast-Universal.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-Universal.zip) |
-| **`NovaCast-AppleSilicon.zip`** | **Apple Silicon (`arm64`) 专版** | 搭载 M 系列芯片的 Mac | [直链下载](downloads/NovaCast-AppleSilicon.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-AppleSilicon.zip) |
-| **`NovaCast-Intel.zip`** | **Intel (`x86_64`) 专版** | Intel 处理器 Mac | [直链下载](downloads/NovaCast-Intel.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-Intel.zip) |
+| **`NovaCast-Universal.zip`** | **Universal 2 通用版 (推荐)** | M1–M4 Apple Silicon 与 Intel Mac 全系列 | [直链下载](downloads/NovaCast-Universal.zip) | [Release v1.3.1](https://github.com/jorchford/novacast-app/releases/download/v1.3.1/NovaCast-Universal.zip) |
+| **`NovaCast-AppleSilicon.zip`** | **Apple Silicon (`arm64`) 专版** | 搭载 M 系列芯片的 Mac | [直链下载](downloads/NovaCast-AppleSilicon.zip) | [Release v1.3.1](https://github.com/jorchford/novacast-app/releases/download/v1.3.1/NovaCast-AppleSilicon.zip) |
+| **`NovaCast-Intel.zip`** | **Intel (`x86_64`) 专版** | Intel 处理器 Mac | [直链下载](downloads/NovaCast-Intel.zip) | [Release v1.3.1](https://github.com/jorchford/novacast-app/releases/download/v1.3.1/NovaCast-Intel.zip) |
 
 ### 安装步骤
 1. 下载对应架构的 `.zip` 压缩包并解压。

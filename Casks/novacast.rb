@@ -4,9 +4,9 @@
 cask "novacast" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "1.3"
-  sha256 arm:   "afd61690cd2ef7eb6051b76a3a02e097d70bd07216d8c8818066cc1b8173f4f0",
-         intel: "4e67360463ac907dc4978123b24c635e811688ea0d9e99c456a20161069a8bf3"
+  version "1.3.1"
+  sha256 arm:   "008b7af9283e4da166def28585ac0917dfe7191f6737441dd7a29840d843a6f8",
+         intel: "34d4e875d058b4f8049a5d40074bcc2392a3a5960128da84e16fcb8219ffd1d9"
 
   url "https://github.com/jorchford/novacast-app/releases/download/v#{version}/NovaCast-#{arch}.zip"
   name "NovaCast"

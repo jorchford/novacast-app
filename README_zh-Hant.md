@@ -28,7 +28,7 @@
 
 ---
 
-## 📦 下載與安裝指引（`v1.3`, Build 2）
+## 📦 下載與安裝指引（`v1.3.1`, Build 3）
 
 ### 🍺 Homebrew Cask
 
@@ -40,9 +40,9 @@ brew install --cask jorchford/novacast-app/novacast
 
 | 檔案名稱 | 架構 | 適用機型 | 直接下載 | GitHub Release |
 | :--- | :--- | :--- | :--- | :--- |
-| **`NovaCast-Universal.zip`** | **Universal 2 通用版 (推薦)** | 所有 Apple Silicon (M1–M4) 與 Intel Mac | [直鏈下載](downloads/NovaCast-Universal.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-Universal.zip) |
-| **`NovaCast-AppleSilicon.zip`** | **Apple Silicon (`arm64`)** | M 系列晶片 Mac | [直鏈下載](downloads/NovaCast-AppleSilicon.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-AppleSilicon.zip) |
-| **`NovaCast-Intel.zip`** | **Intel (`x86_64`)** | Intel 處理器 Mac | [直鏈下載](downloads/NovaCast-Intel.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-Intel.zip) |
+| **`NovaCast-Universal.zip`** | **Universal 2 通用版 (推薦)** | 所有 Apple Silicon (M1–M4) 與 Intel Mac | [直鏈下載](downloads/NovaCast-Universal.zip) | [Release v1.3.1](https://github.com/jorchford/novacast-app/releases/download/v1.3.1/NovaCast-Universal.zip) |
+| **`NovaCast-AppleSilicon.zip`** | **Apple Silicon (`arm64`)** | M 系列晶片 Mac | [直鏈下載](downloads/NovaCast-AppleSilicon.zip) | [Release v1.3.1](https://github.com/jorchford/novacast-app/releases/download/v1.3.1/NovaCast-AppleSilicon.zip) |
+| **`NovaCast-Intel.zip`** | **Intel (`x86_64`)** | Intel 處理器 Mac | [直鏈下載](downloads/NovaCast-Intel.zip) | [Release v1.3.1](https://github.com/jorchford/novacast-app/releases/download/v1.3.1/NovaCast-Intel.zip) |
 
 ---
 
