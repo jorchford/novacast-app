@@ -57,15 +57,15 @@
 brew install --cask jorchford/novacast-app/novacast
 ```
 
-### 📥 Option 2: Precompiled & Apple-Notarized Binaries (`v1.2`, Build 1)
+### 📥 Option 2: Precompiled & Apple-Notarized Binaries (`v1.3`, Build 2)
 
 Download precompiled, Developer ID signed, and Apple-notarized `.zip` archives from [GitHub Releases](https://github.com/jorchford/novacast-app/releases), the [`downloads/`](downloads) directory, or [NeedAI Official Page](https://www.needai.top/app/novacast):
 
 | File | Architecture | Compatibility | Direct Download | GitHub Release |
 | :--- | :--- | :--- | :--- | :--- |
-| **`NovaCast-Universal.zip`** | **Universal 2 (Recommended)** | All Apple Silicon (M1–M4) & Intel Macs | [Direct Zip](downloads/NovaCast-Universal.zip) | [Release v1.2](https://github.com/jorchford/novacast-app/releases/download/v1.2/NovaCast-Universal.zip) |
-| **`NovaCast-AppleSilicon.zip`** | **Apple Silicon (`arm64`)** | M-Series Macs | [Direct Zip](downloads/NovaCast-AppleSilicon.zip) | [Release v1.2](https://github.com/jorchford/novacast-app/releases/download/v1.2/NovaCast-AppleSilicon.zip) |
-| **`NovaCast-Intel.zip`** | **Intel (`x86_64`)** | Intel-based Macs | [Direct Zip](downloads/NovaCast-Intel.zip) | [Release v1.2](https://github.com/jorchford/novacast-app/releases/download/v1.2/NovaCast-Intel.zip) |
+| **`NovaCast-Universal.zip`** | **Universal 2 (Recommended)** | All Apple Silicon (M1–M4) & Intel Macs | [Direct Zip](downloads/NovaCast-Universal.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-Universal.zip) |
+| **`NovaCast-AppleSilicon.zip`** | **Apple Silicon (`arm64`)** | M-Series Macs | [Direct Zip](downloads/NovaCast-AppleSilicon.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-AppleSilicon.zip) |
+| **`NovaCast-Intel.zip`** | **Intel (`x86_64`)** | Intel-based Macs | [Direct Zip](downloads/NovaCast-Intel.zip) | [Release v1.3](https://github.com/jorchford/novacast-app/releases/download/v1.3/NovaCast-Intel.zip) |
 
 ### Setup Steps
 1. Download and unzip the archive for your Mac.

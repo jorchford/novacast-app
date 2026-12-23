@@ -1,12 +1,12 @@
 {
-  "version": "1.2",
-  "build": 1,
-  "title": "NovaCast v1.2 — Xcode Cross-Network Wireless iPhone Debugging",
-  "releaseDate": "2026-12-12",
+  "version": "1.3",
+  "build": 2,
+  "title": "NovaCast v1.3 — Creem Checkout & Ed25519 Activation Hardening",
+  "releaseDate": "2026-12-23",
   "minOSVersion": "14.0",
   "notes": {
-    "zh": "NovaCast 1.2 更新说明：\n• 跨网段无线真机调试：通过 Tailscale、Netbird、ZeroTier 或自定义 IP 建立 CoreDevice 与 Bonjour 本地代理网桥，突破同局域网限制使用 Xcode、LLDB 与 Instruments\n• 超时加固与流控优化：加固进程执行超时处理与有界 UDP 转发流控，修复本地 Bonjour 端口冲突并避免无谓唤醒 Tailscale\n• 完整三语本地化界面：全面支持 简体中文、English 与 繁體中文 的界面、核心状态与错误提示，支持实时切换与跟系统匹配\n• Developer ID 签名与 Apple 云端公证：提供 Apple Silicon (arm64)、Intel (x86_64) 与 Universal 2 通用安装包，全部通过签名与公证校验",
-    "en": "NovaCast 1.2 Highlights:\n• Cross-Network Xcode Wireless Debugging: seamlessly bridges CoreDevice & Bonjour records over Tailscale, Netbird, ZeroTier, or Manual IP for remote LLDB & Instruments sessions\n• Process & UDP Flow Hardening: hardened subprocess timeouts, bounded UDP flows, prevented local Bonjour collisions, and eliminated unnecessary Tailscale wakeups\n• Complete 3-Language UI: full support for English, Simplified Chinese (简体中文), and Traditional Chinese (繁體中文) across UI, core status, and diagnostics\n• Developer ID Signed & Apple Notarized: standalone Universal 2, Apple Silicon (arm64), and Intel (x86_64) packages signed and stapled for macOS 14.0+"
+    "zh": "NovaCast 1.3 更新说明：\n• 新增 Creem 全球安全收银台作为默认购买渠道（$10 一次性买断，支持银行卡、Apple Pay 与支付宝），同时保留爱发电（¥68）切换与二维码支付\n• 修复激活时 Ed25519 签名字段解析问题，严格校验服务端返回的 token 签名，并补齐错误提示透传\n• 新增在线解绑与启动校验接口（/api/license/deactivate 与 /api/license/verify），换机解绑可正确释放服务器绑定名额\n• 支持付款后后台自动轮询检测并一键激活 PRO，修正官网专页链接至 https://app.needai.top/app/novacast",
+    "en": "NovaCast 1.3 Highlights:\n• Added Creem Global Checkout as the primary purchase option ($10 one-time, Card / Apple Pay / Alipay) with QR code, keeping Afdian (¥68) available\n• Fixed Ed25519 signature verification to strictly validate the server-issued token field and surface detailed activation errors\n• Added online deactivation and verification (/api/license/deactivate & /api/license/verify) so transferring Macs properly releases server slots\n• Added background payment polling for instant PRO auto-activation and updated official page link to https://app.needai.top/app/novacast"
   },
   "downloads": {
     "github": {
